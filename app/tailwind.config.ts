@@ -9,6 +9,7 @@ const config: Config = {
     extend: {},
   },
   plugins: [require("daisyui")],
+  // @ts-ignore - ignore type check for daisyui property
   daisyui: {
     themes: ["light", "dark", "cupcake"], // optional themes
   },
